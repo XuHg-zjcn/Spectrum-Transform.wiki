@@ -39,4 +39,4 @@ thermal image look like noise
 
 ![double forward slash in thermal image seriously](https://github.com/XuHg-zjcn/Spectrum-Transform/raw/master/image_collection_example/double_forward_slash-FLIR9541.png)
 
-I'm not remove it now
+double forward slash in thermal image seriously, I'm will remove it, but not now
